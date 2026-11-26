@@ -1,0 +1,14 @@
+n_grains = 10648
+attributes = [
+    "positions",
+    "velocities",
+    "radii",
+    "masses",
+]
+gravity = [
+    0.0,
+    -9.81,
+    0.0,
+]
+dt = 0.0001
+tmax = 1.0

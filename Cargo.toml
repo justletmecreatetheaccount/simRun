@@ -1,0 +1,22 @@
+[package]
+name = "simrun"
+version = "0.1.0"
+edition = "2024"
+
+[package.metadata.wgsl-analyzer]
+edition = "2026_pre"
+package_manager = "cargo"
+root = "src/shaders"
+
+[dependencies]
+bytemuck = "1.25.2"
+egui = "0.33.3"
+env_logger = "0.11.11"
+glam = { version = "0.34.1", features = ["bytemuck"] }
+glfw = "0.63.0"
+pollster = "1.0.1"
+wgpu = "30.0.1"
+simgrain = { git = "https://github.com/justletmecreatetheaccount/simgrain.git" }
+
+[patch.'https://github.com/justletmecreatetheaccount/simgrain.git']
+simgrain = { path = "../simgrain" }
